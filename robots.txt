@@ -1,0 +1,7 @@
+# robots.txt for https://hydroclimlab.uk
+# Allow all crawlers full access to the site.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://hydroclimlab.uk/sitemap.xml
